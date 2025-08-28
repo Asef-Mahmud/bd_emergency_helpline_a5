@@ -9,17 +9,17 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Emergency Hotline BD</title>
 </head>
-<body class="hind-madurai-regular container mx-auto bg-[#F5FFF6] lg:max-w-[1920px]">
+<body class="hind-madurai-regular container mx-auto bg-[#F5FFF6] max-w-[1920px]">
 
     <!-- NAV SECTION -->
-     <nav class="px-3 lg:px-16 py-6 bg-white flex items-center justify-between">
-        <div class="flex items-center gap-2">
+     <nav class="px-4 lg:px-16 py-6 bg-white flex gap-3 items-center justify-between">
+        <div class="flex items-center gap-1 lg:gap-2">
             <img class="w-12 h-12" src="assets/logo.png" alt="">
-            <h1 class="text-[#006747] font-extrabold leading-5">Emergency <br>Service</h1>
+            <h1 class="text-[#006747] text-sm lg:text-2xl font-extrabold lg:leading-6">Emergency <br>Service</h1>
         </div>
 
 
-        <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center justify-between gap-1 lg:gap-3">
             <!-- HEART -->
             <div class="max-w-[120px] h-auto px-[10px] py-2 bg-[rgba(65,255,107,0.1)] rounded-2xl flex items-center justify-center gap-3">
                 <h1 class="font-black">0</h1>
@@ -32,25 +32,242 @@
             </div>
 
             <!-- BUTTON COPY -->
-            <button class="btn btn-active bg-[#00A63E] text-white rounded-3xl max-w-32 border-none">2 Copy</button>
+            <button class="btn btn-active bg-[#00A63E] text-white rounded-3xl max-w-32 border-none"><span>0</span>Copy</button>
         </div>
      </nav>
 
      <!-- ---------------------------------------XXXXXXXXXXXXXXXXXXXXX------------------------------------->
      <!-- Hero/Banner Section starts here -->
-     <section class="bg-green-950 text-center py-5 bg-gradient-to-r from-[#013223] via-[rgba(0,103,71,1)] to-[#013223] px-3">
+     <section class="bg-green-950 text-center py-8 lg:py-5 px-3 bg-gradient-to-r from-[#013223] via-[rgba(0,103,71,1)] to-[#013223]">
         <img src="assets/logo-dark.png" alt="" class="mx-auto w-24 h-24">
-        <h1 class="text-4xl font-bold text-white my-5">Emergency Service Directory</h1>
-        <p class="text-xl font-semibold text-white">Government Emergency Services at Your Fingertip - A Project by  Government of the People's Republic of Bangladesh</p>
+        <h1 class="text-2xl lg:text-4xl font-bold text-white my-5">Emergency Service Directory</h1>
+        <p class="text-lg lg:text-xl font-semibold text-white">Government Emergency Services at Your Fingertip - A Project by  Government of the People's Republic of Bangladesh</p>
      </section>
 
 
      <!-- ---------------------------------------XXXXXXXXXXXXXXXXXXXXX------------------------------------->
-    <!-- <i class="fa-solid fa-clock"></i> -->
+    <!-- Main Section starts here -->
+     <main class="px-4 lg:px-16 py-12 flex flex-col-reverse gap-5 lg:flex-row lg:gap-[30px]">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:w-[75%]">
+            <!-- CARDS -->
+            <!-- Card 1 -->
+            <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/emergency.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">National Emergency Number</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">National Emergency</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-[45px]">
+                    <h5>All</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[#DFEFFF] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/police.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Police Helpline Number</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Police</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-16">
+                    <h5>Police</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/fire-service.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Fire Service Number</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Fire Service</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-[50px]">
+                    <h5>Fire</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/ambulance.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Ambulance Service</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Ambulance</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">1994-999999</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-18">
+                    <h5>Health</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- CArd 5 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/emergency.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Women and Child Helpline</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Women and Child Helpline</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">109</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-[55px]">
+                    <h5>Help</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/emergency.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Anti-Corruption Helpline</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Anti-Corruption</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">106</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-16">
+                    <h5>Govt.</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- CArd 7 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/emergency.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Electricity Helpline</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Electricity Outage</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">16216</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-24">
+                    <h5>Electricity</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-pink-200 p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/brac.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Brac Helpline</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Brac</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">16445</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-14">
+                    <h5>NGO</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+            <!-- Card 9 -->
+             <div class="w-full p-8 bg-white rounded-xl flex flex-col justify-between">
+                <div class="flex justify-between items-center mb-4">
+                    <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
+                        <img src="assets/Bangladesh-Railway.png" alt="" class="w-8 h-8">
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Bangladesh Railway Helpline</h3>
+                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Bangladesh Railway</h4>
+                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">163</h2>
+                <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-16">
+                    <h5>Travel</h5>    
+                </div>
+            
+                <div class="mt-5 flex gap-2">
+                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- HISTORY SECTION -->
+        <div class="w-full p-8 bg-white rounded-xl lg:w-[25%]">
+            <div class="flex justify-between items-center mb-4">
+                <h4 class="text-[rgba(92,92,92,1)]"><i class="fa-solid fa-clock mr-2"></i>Call History</h4>
+                <button class="btn btn-active bg-[#00A63E] text-white rounded-3xl max-w-32 border-none">Clear</button>
+            </div>
+            <!-- History1 -->
+            <div class="flex justify-between items-center gap-2 mb-5">
+                <div class="w-[70%]">
+                    <h3 class="text-[rgba(17,17,17,1)] text-sm font-bold">Bangladesh Railway Helpline</h3>
+                    <h2>163</h2>
+                </div>
+                <p class="text-xs">11:36:58 AM</p>
+            </div>
+
+            <div class="flex justify-between items-center gap-2 mb-5">
+                <div class="w-[70%]">
+                    <h3 class="text-[rgba(17,17,17,1)] text-sm font-bold">Bangladesh Railway Helpline</h3>
+                    <h2>163</h2>
+                </div>
+                <p class="text-xs">11:36:58 AM</p>
+            </div>
+        </div>
+
+    </main>
     
-
-
-
     <script src="js/script.js"></script>
 </body>
 </html>
