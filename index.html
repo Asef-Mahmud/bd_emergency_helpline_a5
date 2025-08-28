@@ -22,17 +22,17 @@
         <div class="flex items-center justify-between gap-1 lg:gap-3">
             <!-- HEART -->
             <div class="max-w-[120px] h-auto px-[10px] py-2 bg-[rgba(65,255,107,0.1)] rounded-2xl flex items-center justify-center gap-3">
-                <h1 class="font-black">0</h1>
+                <h1 class="font-black" id="heart-count">0</h1>
                 <img class="w-6 h-5" src="assets/heart.png" alt="">
             </div>
             <!-- COINS -->
             <div class="max-w-[120px] h-auto px-[10px] py-2 bg-[rgba(65,255,107,0.1)] rounded-2xl flex items-center justify-center gap-3">
-                <h1 class="font-black">100</h1>
+                <h1 id="total-coins" class="font-black">100</h1>
                 <img class="w-6 h-5" src="assets/coin.png" alt="">
             </div>
 
             <!-- BUTTON COPY -->
-            <button class="btn btn-active bg-[#00A63E] text-white rounded-3xl max-w-32 border-none"><span>0</span>Copy</button>
+            <button class="btn btn-active bg-[#00A63E] text-white rounded-3xl max-w-32 border-none"><span id="copy-count">0</span>Copy</button>
         </div>
      </nav>
 
@@ -56,18 +56,18 @@
                     <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/emergency.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-1" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">National Emergency Number</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">National Emergency</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
+                <h4 id="service-1" class="mb-5 text-[rgba(92,92,92,1)]">National Emergency</h4>
+                <h2 id="service-1-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-[45px]">
                     <h5>All</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-1" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-1" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -77,18 +77,18 @@
                     <div class="bg-[#DFEFFF] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/police.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-2" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Police Helpline Number</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Police</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
+                <h4 id="service-2" class="mb-5 text-[rgba(92,92,92,1)]">Police</h4>
+                <h2 id="service-2-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-16">
                     <h5>Police</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-2" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-2" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -98,18 +98,18 @@
                     <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/fire-service.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-3" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Fire Service Number</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Fire Service</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
+                <h4 id="service-3" class="mb-5 text-[rgba(92,92,92,1)]">Fire Service</h4>
+                <h2 id="service-3-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">999</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-[50px]">
                     <h5>Fire</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-3" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-3" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -119,18 +119,18 @@
                     <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/ambulance.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-4" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Ambulance Service</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Ambulance</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">1994-999999</h2>
+                <h4 id="service-4" class="mb-5 text-[rgba(92,92,92,1)]">Ambulance</h4>
+                <h2 id="service-4-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">1994-999999</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-18">
                     <h5>Health</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-4" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-4" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -140,18 +140,18 @@
                     <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/emergency.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-5" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Women and Child Helpline</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Women and Child Helpline</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">109</h2>
+                <h4 id="service-5" class="mb-5 text-[rgba(92,92,92,1)]">Women and Child Helpline</h4>
+                <h2 id="service-5-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">109</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-[55px]">
                     <h5>Help</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-5" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-5" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -161,18 +161,18 @@
                     <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/emergency.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-6" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Anti-Corruption Helpline</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Anti-Corruption</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">106</h2>
+                <h4 id="service-6" class="mb-5 text-[rgba(92,92,92,1)]">Anti-Corruption</h4>
+                <h2 id="service-6-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">106</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-16">
                     <h5>Govt.</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-6" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-6" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -182,18 +182,18 @@
                     <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/emergency.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-7" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Electricity Helpline</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Electricity Outage</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">16216</h2>
+                <h4 id="service-7" class="mb-5 text-[rgba(92,92,92,1)]">Electricity Outage</h4>
+                <h2 id="service-7-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">16216</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-24">
                     <h5>Electricity</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-7" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-7" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -203,18 +203,18 @@
                     <div class="bg-pink-200 p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/brac.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-8" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Brac Helpline</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Brac</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">16445</h2>
+                <h4 id="service-8" class="mb-5 text-[rgba(92,92,92,1)]">Brac</h4>
+                <h2 id="service-8-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">16445</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-14">
                     <h5>NGO</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-8" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-8" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
@@ -224,48 +224,37 @@
                     <div class="bg-[rgba(255,227,226,1)] p-4 w-16 h-16 rounded-2xl">
                         <img src="assets/Bangladesh-Railway.png" alt="" class="w-8 h-8">
                     </div>
-                    <i class="fa-regular fa-heart"></i>
+                    <i id="heart-btn-9" class="fa-regular fa-heart"></i>
                 </div>
                 <h3 class="text-[rgba(17,17,17,1)] text-2xl lg:text-xl font-bold">Bangladesh Railway Helpline</h3>
-                <h4 class="mb-5 text-[rgba(92,92,92,1)]">Bangladesh Railway</h4>
-                <h2 class="text-[rgba(17,17,17,1)] text-3xl font-bold">163</h2>
+                <h4 id="service-9" class="mb-5 text-[rgba(92,92,92,1)]">Bangladesh Railway</h4>
+                <h2 id="service-9-num" class="text-[rgba(17,17,17,1)] text-3xl font-bold">163</h2>
                 <div class="mt-1 bg-gray-100 px-3 py-1 rounded-3xl max-w-16">
                     <h5>Travel</h5>    
                 </div>
             
                 <div class="mt-5 flex gap-2">
-                    <button class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg"><i class="fa-solid fa-copy"></i>Copy</button>
-                    <button class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E]"><i class="fa-solid fa-phone"></i>Call</button>
+                    <button id="copy-button-9" class="btn btn-wide max-w-[50%] text-[#5C5C5C] bg-white font-medium rounded-lg hover:text-white hover:bg-[#5C5C5C] hover:text-base"><i class="fa-solid fa-copy"></i>Copy</button>
+                    <button id="call-button-9" class="btn btn-wide max-w-[50%] text-white bg-[#00A63E] font-medium rounded-lg border-[#00A63E] hover:text-[#00A63E] hover:bg-white hover:border-black hover:text-base"><i class="fa-solid fa-phone"></i>Call</button>
                 </div>
             </div>
 
         </div>
+
+
+<!-- ---------------------------------------XXXXXXXXXXXXXXXXXXXXX------------------------------------->
 
 
         <!-- HISTORY SECTION -->
         <div class="w-full p-8 bg-white rounded-xl lg:w-[25%]">
             <div class="flex justify-between items-center mb-4">
-                <h4 class="text-[rgba(92,92,92,1)]"><i class="fa-solid fa-clock mr-2"></i>Call History</h4>
-                <button class="btn btn-active bg-[#00A63E] text-white rounded-3xl max-w-32 border-none">Clear</button>
-            </div>
-            <!-- History1 -->
-            <div class="flex justify-between items-center gap-2 mb-5">
-                <div class="w-[70%]">
-                    <h3 class="text-[rgba(17,17,17,1)] text-sm font-bold">Bangladesh Railway Helpline</h3>
-                    <h2>163</h2>
-                </div>
-                <p class="text-xs">11:36:58 AM</p>
+                <h4 class="text-[rgba(92,92,92,1)] text-lg"><i class="fa-solid fa-clock mr-2"></i>Call History</h4>
+                <button id="clear-button" class="btn btn-active bg-[#00A63E] text-white rounded-3xl max-w-44 border-none">Clear</button>
             </div>
 
-            <div class="flex justify-between items-center gap-2 mb-5">
-                <div class="w-[70%]">
-                    <h3 class="text-[rgba(17,17,17,1)] text-sm font-bold">Bangladesh Railway Helpline</h3>
-                    <h2>163</h2>
-                </div>
-                <p class="text-xs">11:36:58 AM</p>
+            <div id="call-history-container">
             </div>
         </div>
-
     </main>
     
     <script src="js/script.js"></script>
