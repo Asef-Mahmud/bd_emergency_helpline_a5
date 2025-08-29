@@ -49,6 +49,7 @@ function copyCount(id1, id2){
         let copyCountNumber = parseInt(copyCountValue)
         const serviceNumber = document.getElementById(id2).innerText
 
+        navigator.clipboard.writeText(serviceNumber).then(() => {
         // Alert on click
         window.alert(serviceNumber + " "+'copied')
 
@@ -56,6 +57,9 @@ function copyCount(id1, id2){
 
         copyCount.innerText = copyCountNumber
         return copyCount
+        }).catch(err => {
+            console.error("Failed to copy: ", err);
+        });
     })
 }
 
